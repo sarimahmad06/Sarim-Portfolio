@@ -1,0 +1,7 @@
+Primary Green	#22C55E
+Dark Green (hover)	#16A34A
+Lime Accent	#84CC16
+Background	#F8FAFC
+Dark Text	#1F2937
+Light Gray	#E5E7EB
+White	#FFFFFF
